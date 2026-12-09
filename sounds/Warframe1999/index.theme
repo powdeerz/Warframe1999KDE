@@ -1,0 +1,7 @@
+[Sound Theme]
+Name=Warframe1999
+Inherits=ocean
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo
